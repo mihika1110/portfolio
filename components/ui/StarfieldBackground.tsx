@@ -2,7 +2,7 @@
 
 import React, { useRef, useEffect } from "react";
 
-const STAR_COUNT = 120;
+const STAR_COUNT = 70;
 const STAR_COLOR = "rgba(255,255,255,0.85)";
 const STAR_SIZE = 1.2;
 const STAR_SPEED = 0.15;
@@ -83,10 +83,15 @@ const StarfieldBackground: React.FC = () => {
       }
     }
 
-    function animate() {
+    let lastTime = 0;
+    const FRAME_INTERVAL = 1000 / 30;
+
+    function animate(time = 0) {
+      animationId = requestAnimationFrame(animate);
+      if (document.hidden || time - lastTime < FRAME_INTERVAL) return;
+      lastTime = time;
       update();
       draw();
-      animationId = requestAnimationFrame(animate);
     }
     animate();
 
@@ -102,8 +107,8 @@ const StarfieldBackground: React.FC = () => {
       pointer.current.x = x;
       pointer.current.y = y;
     }
-    window.addEventListener("mousemove", handlePointer);
-    window.addEventListener("touchmove", handlePointer);
+    window.addEventListener("mousemove", handlePointer, { passive: true });
+    window.addEventListener("touchmove", handlePointer, { passive: true });
 
     return () => {
       window.removeEventListener("resize", resize);
