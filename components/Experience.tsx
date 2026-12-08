@@ -2,6 +2,27 @@ import React from "react";
 
 const experienceData = [
   {
+    title: "Software Engineer Intern",
+    company: "Google",
+    year: "May 2026 - August 2026",
+    description: (
+      <ul className="list-disc list-inside space-y-1.5 mt-2">
+        <li>
+          Scaled open-source build infrastructure by implementing a dev-to-prod promotion pipeline, leveraging Google Cloud Build to automate secure Docker image creation and eliminate manual deployment bottlenecks, reducing the manual effort by 100%.
+        </li>
+        <li>
+          Enhanced the build pipeline by replacing hardcoded image SHAs with a dynamic image SHA resolution system that retrieves image digests from Google Cloud Artifact Registry and stores them in Cloud Spanner.
+        </li>
+        <li>
+          Strengthened software supply chain traceability by integrating Google Cloud Build to automate Software Bill of Materials (SBOM) generation for 100% build environments.
+        </li>
+        <li>
+          <span className="font-medium text-gray-200">Tech:</span> Go, Python, Protocol Buffers (Proto), TextProto, YAML, Dockerfile, Docker, Google Cloud Build, Pantheon Artifact Registry, Cloud Spanner, Unit Testing
+        </li>
+      </ul>
+    )
+  },
+  {
     title: "Completed Student Upskilling Launchpad Program by Google",
     company: "Google",
     year: "May 2025",

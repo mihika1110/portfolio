@@ -3,15 +3,22 @@ import { motion } from "framer-motion";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 
 const courses = [
-  "Data Structures & Algorithms",
   "Artificial Intelligence",
+  "Compiler",
+  "Computer Network",
+  "Cyber Security",
+  "Data Structures & Algorithms",
   "Database Management Systems",
-  "Optimization Techniques",
+  "Deep Learning",
+  "Discrete Mathematics",
+  "Formal Language and Automata Theory",
+  "Internet of Things",
   "Machine Learning",
-  "Web Development",
-  "Operating System ",
-  "Computer Network ",
+  "Object-Oriented Programming",
+  "Operating System",
+  "Optimization Techniques",
   "Programming and Data Structures",
+  "Web Development",
 ];
 
 const Coursework = () => (

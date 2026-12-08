@@ -9,7 +9,7 @@ const educationData = [
     institution: "IIT Patna",
     year: "2023 - 2027",
     details:
-      "Relevant Courseworks: Data Structures & Algorithms, Artificial Intelligence, DBMS, Operating System, Computer Network. CGPA: 7.64/10.",
+      "Relevant Courseworks: Data Structures & Algorithms, Artificial Intelligence, DBMS, Operating System, Computer Network. CGPA: 7.79/10.",
     icon: <FaUniversity className="text-3xl text-purple-300 mb-2" />,
   },
 
