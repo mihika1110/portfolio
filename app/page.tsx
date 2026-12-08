@@ -1,24 +1,26 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import { navItems } from "@/data";
 
 import Hero from "@/components/Hero";
-import Grid from "@/components/Grid";
-import Footer from "@/components/Footer";
-import Approach from "@/components/Approach";
-import Experience from "@/components/Experience";
-import RecentProjects from "@/components/RecentProjects";
 import About from "@/components/About";
 import Education from "@/components/Education";
+import Experience from "@/components/Experience";
 import Achievements from "@/components/Achievements";
 import Coursework from "@/components/Coursework";
 import Skills from "@/components/Skills";
 import DownloadResume from "@/components/DownloadResume";
-import ProfileSection from "@/components/ProfileSection";
-import PositionOfResponsibilities from "@/components/PositionOfResponsibilities";
 import CollabBox from "@/components/CollabBox";
-import LiveStatusBox from "@/components/LiveStatusBox";
 import { FloatingNav } from "@/components/ui/FloatingNavbar";
+
+const Grid = dynamic(() => import("@/components/Grid"), { ssr: false });
+const RecentProjects = dynamic(() => import("@/components/RecentProjects"), { ssr: false });
+const ProfileSection = dynamic(() => import("@/components/ProfileSection"), { ssr: false });
+const PositionOfResponsibilities = dynamic(() => import("@/components/PositionOfResponsibilities"), { ssr: false });
+const LiveStatusBox = dynamic(() => import("@/components/LiveStatusBox"), { ssr: false });
+const Approach = dynamic(() => import("@/components/Approach"), { ssr: false });
+const Footer = dynamic(() => import("@/components/Footer"), { ssr: false });
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button as MovingGlow } from "@/components/ui/MovingBorders";

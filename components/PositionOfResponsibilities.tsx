@@ -44,9 +44,10 @@ const PositionOfResponsibilities = () => (
           key={idx}
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
           whileHover={{ scale: 1.05, boxShadow: "0 0 32px #a78bfa" }}
           transition={{ duration: 0.5, delay: idx * 0.15 }}
-          className="bg-gradient-to-br from-black/80 via-purple-900/60 to-blue-900/60 border border-purple-500/40 rounded-2xl p-6 shadow-lg hover:shadow-purple-400/60 transition-all duration-300 backdrop-blur-md"
+          className="bg-gradient-to-br from-black/80 via-purple-900/60 to-blue-900/60 border border-purple-500/40 rounded-2xl p-6 shadow-lg hover:shadow-purple-400/60 transition-all duration-300"
         >
           <h3 className="text-xl font-bold text-purple-300 mb-1">
             {pos.title}

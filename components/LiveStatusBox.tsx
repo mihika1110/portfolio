@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 
 const statuses = [
-  { label: "Currently Learning", value: "Operating System and Computer Network" },
+  { label: "Currently Learning", value: "System Design" },
   { label: "Looking For", value: "6 Months Internship Opportunities", hasBlinkingDot: true },
 ];
 

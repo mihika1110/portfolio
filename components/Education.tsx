@@ -58,6 +58,7 @@ const Education = () => {
             key={idx}
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
             whileHover={{ scale: 1.05, boxShadow: "0 0 32px #a78bfa" }}
             transition={{ duration: 0.5, delay: idx * 0.15 }}
             className={`bg-transparent border border-purple-500/40 rounded-2xl p-8 shadow-lg hover:shadow-purple-400/60 transition-all duration-300 backdrop-blur-md flex flex-col items-center text-center max-w-md w-full min-h-[260px] ${
