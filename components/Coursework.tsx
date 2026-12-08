@@ -28,12 +28,11 @@ const Coursework = () => (
       {courses.map((course, idx) => (
         <motion.div
           key={idx}
-          initial={{ opacity: 0, scale: 0.9 }}
-          whileInView={{ opacity: 1, scale: 1 }}
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          whileHover={{ scale: 1.05, boxShadow: "0 0 32px #60a5fa" }}
-          transition={{ duration: 0.4, delay: idx * 0.1 }}
-          className="bg-gradient-to-br from-black/80 via-blue-900/60 to-purple-900/60 border border-blue-400/40 rounded-2xl p-6 shadow-lg hover:shadow-blue-400/60 transition-all duration-300 text-center"
+          transition={{ duration: 0.3, delay: idx * 0.04 }}
+          className="bg-white/[0.03] border border-white/10 hover:border-purple-400/40 rounded-2xl p-5 transition-colors duration-300 text-center"
         >
           <span className="text-lg font-semibold text-blue-300">{course}</span>
         </motion.div>

@@ -38,23 +38,28 @@ const PositionOfResponsibilities = () => (
       words="Positions of Responsibility"
       className="text-4xl md:text-5xl text-center mb-10"
     />
-    <div className="grid md:grid-cols-2 gap-8 w-full max-w-4xl">
+    <div className="grid md:grid-cols-2 gap-6 w-full max-w-5xl">
       {positions.map((pos, idx) => (
         <motion.div
           key={idx}
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          whileHover={{ scale: 1.05, boxShadow: "0 0 32px #a78bfa" }}
-          transition={{ duration: 0.5, delay: idx * 0.15 }}
-          className="bg-gradient-to-br from-black/80 via-purple-900/60 to-blue-900/60 border border-purple-500/40 rounded-2xl p-6 shadow-lg hover:shadow-purple-400/60 transition-all duration-300"
+          transition={{ duration: 0.4, delay: idx * 0.1 }}
+          className="bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 hover:border-purple-400/40 rounded-2xl p-6 transition-colors duration-300 flex flex-col justify-between"
         >
-          <h3 className="text-xl font-bold text-purple-300 mb-1">
-            {pos.title}
-          </h3>
-          <div className="text-gray-300 text-sm font-medium">{pos.org}</div>
-          <div className="text-gray-400 text-xs mb-2">{pos.year}</div>
-          <p className="text-gray-300 text-sm">{pos.desc}</p>
+          <div>
+            <div className="flex items-start justify-between gap-3 mb-2">
+              <h3 className="text-lg font-semibold text-white">
+                {pos.title}
+              </h3>
+              <span className="shrink-0 px-2.5 py-0.5 rounded-full text-xs font-medium bg-purple-500/10 text-purple-300 border border-purple-500/20">
+                {pos.year}
+              </span>
+            </div>
+            <div className="text-purple-300 text-sm font-medium mb-3">{pos.org}</div>
+            <p className="text-gray-300 text-sm leading-relaxed">{pos.desc}</p>
+          </div>
         </motion.div>
       ))}
     </div>

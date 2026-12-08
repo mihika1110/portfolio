@@ -14,20 +14,6 @@ const educationData = [
   },
 
   {
-    degree: "High School",
-    institution: "DAV School, Lakheri",
-    year: "2019 - 2020",
-    details: (
-      <>
-        Science, Maths, English, Social Science, Hindi.
-        <br />
-        Percentage: 94.5%.
-      </>
-    ),
-    icon: <FaSchool className="text-3xl text-blue-300 mb-2" />,
-  },
-
-  {
     degree: "Higher Secondary School",
     institution: "DAV School, Lakheri",
     year: "2021 - 2022",
@@ -36,6 +22,20 @@ const educationData = [
         PCM, English, Physical Education.
         <br />
         Percentage: 95.8%.
+      </>
+    ),
+    icon: <FaSchool className="text-3xl text-blue-300 mb-2" />,
+  },
+
+  {
+    degree: "High School",
+    institution: "DAV School, Lakheri",
+    year: "2019 - 2020",
+    details: (
+      <>
+        Science, Maths, English, Social Science, Hindi.
+        <br />
+        Percentage: 94.5%.
       </>
     ),
     icon: <FaSchool className="text-3xl text-blue-300 mb-2" />,

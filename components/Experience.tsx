@@ -39,13 +39,23 @@ const experienceData = [
 const Experience = () => {
   return (
     <section id="experience" className="w-full py-16 flex flex-col items-center justify-center scroll-mt-24">
-      <h2 className="heading mb-10">Experience</h2>
-      <div className="flex flex-col gap-6 w-full max-w-2xl">
+      <h2 className="heading mb-12">Experience</h2>
+      <div className="flex flex-col gap-6 w-full max-w-5xl">
         {experienceData.map((exp, idx) => (
-          <div key={idx} className="bg-black/40 border border-gray-700 rounded-xl p-6 shadow-lg">
-            <h3 className="text-xl font-semibold text-white mb-1">{exp.title}</h3>
-            <div className="text-gray-400 mb-1">{exp.company} &bull; {exp.year}</div>
-            <div className="text-gray-300 text-sm">{exp.description}</div>
+          <div
+            key={idx}
+            className="bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 hover:border-purple-400/40 rounded-2xl p-6 md:p-8 transition-colors duration-300"
+          >
+            <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
+              <div>
+                <h3 className="text-xl font-semibold text-white">{exp.title}</h3>
+                <div className="text-purple-300 font-medium text-sm">{exp.company}</div>
+              </div>
+              <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-purple-500/10 text-purple-300 border border-purple-500/20 w-fit">
+                {exp.year}
+              </span>
+            </div>
+            <div className="text-gray-300 text-sm leading-relaxed">{exp.description}</div>
           </div>
         ))}
       </div>

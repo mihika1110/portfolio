@@ -2,87 +2,107 @@ import React from "react";
 import { motion } from "framer-motion";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 
-const skills = [
-  // Programming Languages
-  "Go",
-  "Python",
-  "C++",
-  "C",
-  "SQL",
-  "JavaScript",
-  "HTML",
-  "CSS",
-
-  // Core CS & Networking
-  "Data Structures & Algorithms",
-  "DBMS",
-  "Computer Networks",
-  "Routing Protocols",
-  "OOP",
-  "Operating Systems",
-  "Internet of Things",
-
-  // Databases
-  "MySQL",
-  "Cloud Spanner",
-  "Relational Database Design",
-
-  // Cloud, DevOps & Build Systems
-  "Google Cloud Build",
-  "GCP",
-  "Pantheon Artifact Registry",
-  "Docker",
-  "CI/CD",
-
-  // Development, Frameworks & Tooling
-  "Protocol Buffers (Proto)",
-  "TextProto",
-  "Dockerfile",
-  "YAML",
-  "Git",
-  "GitHub",
-  "Bash",
-  "React",
-  "Node.js",
-  "Linux (Ubuntu)",
-
-  // AI, ML & Agentic AI
-  "TensorFlow",
-  "PyTorch",
-  "NumPy",
-  "Pandas",
-  "Time-Series Analysis",
-  "Scikit-learn",
-  "XGBoost",
-  "Reinforcement Learning",
-  "Agentic AI",
-  "Generative AI",
-  "Pattern Recognition",
-  "AI-assisted Development",
-
-  // Soft Skills
-  "Leadership",
-  "Public Speaking",
-  "Teamwork",
-  "Creative Writing",
-  "Perseverance",
+const skillCategories = [
+  {
+    category: "Programming Languages",
+    items: ["Go", "Python", "C++", "C", "SQL", "JavaScript", "HTML", "CSS"],
+  },
+  {
+    category: "Core CS & Networking",
+    items: [
+      "Data Structures & Algorithms",
+      "DBMS",
+      "Computer Networks",
+      "Routing Protocols",
+      "OOP",
+      "Operating Systems",
+      "Internet of Things",
+    ],
+  },
+  {
+    category: "Databases",
+    items: ["MySQL", "Cloud Spanner", "Relational Database Design"],
+  },
+  {
+    category: "Cloud, DevOps & Build Systems",
+    items: [
+      "Google Cloud Build",
+      "GCP",
+      "Pantheon Artifact Registry",
+      "Docker",
+      "CI/CD",
+    ],
+  },
+  {
+    category: "Development, Frameworks & Tooling",
+    items: [
+      "Protocol Buffers (Proto)",
+      "TextProto",
+      "Dockerfile",
+      "YAML",
+      "Git",
+      "GitHub",
+      "Bash",
+      "React",
+      "Node.js",
+      "Linux (Ubuntu)",
+    ],
+  },
+  {
+    category: "AI, ML & Agentic AI",
+    items: [
+      "TensorFlow",
+      "PyTorch",
+      "NumPy",
+      "Pandas",
+      "Time-Series Analysis",
+      "Scikit-learn",
+      "XGBoost",
+      "Reinforcement Learning",
+      "Agentic AI",
+      "Generative AI",
+      "Pattern Recognition",
+      "AI-assisted Development",
+    ],
+  },
+  {
+    category: "Soft Skills",
+    items: [
+      "Leadership",
+      "Public Speaking",
+      "Teamwork",
+      "Creative Writing",
+      "Perseverance",
+    ],
+  },
 ];
 
 const Skills = () => (
   <section id="skills" className="w-full py-16 flex flex-col items-center justify-center scroll-mt-24">
-    <TextGenerateEffect words="Skills & Technologies" className="text-4xl md:text-5xl text-center mb-10" />
-    <div className="flex flex-wrap gap-4 justify-center max-w-4xl">
-      {skills.map((skill, idx) => (
+    <TextGenerateEffect words="Skills & Technologies" className="text-4xl md:text-5xl text-center mb-12" />
+    <div className="grid md:grid-cols-2 gap-6 w-full max-w-5xl">
+      {skillCategories.map((group, idx) => (
         <motion.div
-          key={idx}
+          key={group.category}
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          whileHover={{ scale: 1.08, boxShadow: "0 0 24px #a78bfa" }}
-          transition={{ duration: 0.3, delay: idx * 0.03 }}
-          className="px-6 py-2 rounded-full bg-gradient-to-r from-purple-700/70 to-blue-700/70 text-white font-medium shadow-lg hover:shadow-purple-400/40 transition-all duration-300 border border-purple-400/30"
+          transition={{ duration: 0.35, delay: idx * 0.05 }}
+          className="rounded-2xl bg-white/[0.03] border border-white/10 hover:border-purple-400/40 p-6 transition-colors duration-300"
         >
-          {skill}
+          <h3 className="text-sm font-semibold uppercase tracking-wider text-purple-300 mb-4">
+            {group.category}
+          </h3>
+          <div className="flex flex-wrap gap-2">
+            {group.items.map((skill) => (
+              <span
+                key={skill}
+                className="px-3 py-1.5 rounded-lg bg-white/[0.05] border border-white/10 text-gray-200 text-sm font-medium hover:border-purple-400/50 hover:text-white transition-colors duration-200"
+              >
+                {skill}
+              </span>
+            ))}
+          </div>
         </motion.div>
       ))}
     </div>
