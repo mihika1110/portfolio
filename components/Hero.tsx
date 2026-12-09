@@ -36,8 +36,8 @@ const Hero = () => {
 
       <div className="flex justify-center relative my-20 z-10">
         <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
-          <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-            Code. Create. Conquer.
+          <p className="uppercase tracking-widest text-xs text-center text-purple-200">
+            B.Tech CSE @ IIT Patna &middot; Software Engineer Intern @ Google
           </p>
 
           {/**
@@ -50,8 +50,8 @@ const Hero = () => {
             className="text-center text-[40px] md:text-5xl lg:text-6xl"
           />
 
-          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi! I&apos;m Mihika, a Computer Science undergrad at IIT Patna and a passionate developer building everything from smart apps to AI-powered games.
+          <p className="text-center md:tracking-wider mb-6 text-sm md:text-lg lg:text-xl text-gray-300">
+            Hi! I&apos;m Mihika, a Computer Science undergrad at IIT Patna building scalable cloud infrastructure, full-stack applications, and AI-powered systems.
           </p>
 
           <a href="#about">

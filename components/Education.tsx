@@ -48,31 +48,26 @@ const Education = () => {
       id="education"
       className="w-full py-16 flex flex-col items-center justify-center scroll-mt-24"
     >
-      <TextGenerateEffect
-        words="Education"
-        className="text-4xl md:text-5xl text-center mb-10"
-      />
-      <div className="grid md:grid-cols-2 gap-8 w-full max-w-3xl">
+      <h2 className="heading mb-12">Education</h2>
+      <div className="grid md:grid-cols-3 gap-6 w-full max-w-5xl">
         {educationData.map((edu, idx) => (
           <motion.div
             key={idx}
-            initial={{ opacity: 0, y: 40 }}
+            initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
-            whileHover={{ scale: 1.05, boxShadow: "0 0 32px #a78bfa" }}
-            transition={{ duration: 0.5, delay: idx * 0.15 }}
-            className={`bg-transparent border border-purple-500/40 rounded-2xl p-8 shadow-lg hover:shadow-purple-400/60 transition-all duration-300 backdrop-blur-md flex flex-col items-center text-center max-w-md w-full min-h-[260px] ${
-              idx === educationData.length - 1 ? "md:col-span-2 mx-auto" : ""
-            }`}
+            transition={{ duration: 0.4, delay: idx * 0.1 }}
+            className="bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 hover:border-purple-400/40 rounded-2xl p-6 transition-colors duration-300 flex flex-col items-center text-center"
           >
             {edu.icon}
-            <h3 className="text-xl font-bold text-purple-200 mb-1">
+            <h3 className="text-lg font-semibold text-white mb-1">
               {edu.degree}
             </h3>
-            <div className="text-gray-400 mb-1">
-              {edu.institution} &bull; {edu.year}
+            <div className="text-purple-300 text-sm font-medium mb-1">
+              {edu.institution}
             </div>
-            <div className="text-gray-300 text-sm">{edu.details}</div>
+            <div className="text-gray-400 text-xs mb-3">{edu.year}</div>
+            <div className="text-gray-300 text-sm leading-relaxed">{edu.details}</div>
           </motion.div>
         ))}
       </div>
