@@ -27,7 +27,7 @@ const skillCategories = [
     category: "Cloud, DevOps & Build Systems",
     items: [
       "Google Cloud Build",
-      "GCP",
+      "Google Cloud Platform",
       "Pantheon Artifact Registry",
       "Docker",
       "CI/CD",

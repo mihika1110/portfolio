@@ -4,32 +4,26 @@ import { motion, AnimatePresence } from "framer-motion";
 import { TextGenerateEffect } from "./ui/TextGenerateEffect";
 
 const skills = [
-  "React",
-  "Next.js",
-  "TypeScript",
-  "Tailwind CSS",
+  "Go",
   "Python",
   "C++",
-  "C",
-  "Python",
-  "HTML",
-  "CSS",
-  "Javascript",
+  "Rust",
+  "TypeScript",
+  "JavaScript",
   "SQL",
-  "Kotlin",
-  "MATLAB",
-  "Verilog",
-  "Android Studio",
-  "Adobe Photoshop",
-  "Canva",
-  "Figma",
-  "LaTeX",
-  "Overleaf",
+  "React",
+  "Next.js",
   "Node.js",
-  "Microsoft Teams",
-  "Zoom",
+  "Docker",
+  "Google Cloud Build",
+  "GCP",
+  "Cloud Spanner",
+  "MySQL",
+  "TensorFlow",
+  "PyTorch",
+  "Scikit-learn",
+  "Protocol Buffers",
   "Linux",
-  "Windows",
   "Git",
 ];
 
@@ -70,7 +64,7 @@ const Grid = () => {
               {skills.concat(skills).map((skill, idx) => (
                 <span
                   key={idx}
-                  className="px-6 py-2 rounded-full bg-gradient-to-r from-purple-700/70 to-blue-700/70 text-white font-medium shadow-lg border border-purple-400/30 text-base mx-2 backdrop-blur-md"
+                  className="px-5 py-1.5 rounded-full bg-white/[0.06] text-gray-200 font-medium border border-white/10 text-sm mx-1"
                 >
                   {skill}
                 </span>

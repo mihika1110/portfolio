@@ -11,7 +11,7 @@ const RecentProjects = () => {
   const openProject = projects.find((item) => item.id === openId);
 
   return (
-    <div className="py-20 relative">
+    <div id="projects" className="py-20 relative scroll-mt-24">
       <h1 className="heading">
         A small selection of{" "}
         <span className="text-purple">recent projects</span>
@@ -58,16 +58,6 @@ const RecentProjects = () => {
                   <FaGithub className="me-2" />
                   GitHub
                 </a>
-                <a
-                  href={item.demoVideo && item.demoVideo !== "#" ? item.demoVideo : undefined}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center lg:text-xl md:text-xs text-sm text-purple px-3 py-1 rounded hover:bg-purple-900/30 transition"
-                  onClick={e => e.stopPropagation()}
-                >
-                  <FaPlay className="me-2" />
-                  Demo
-                </a>
               </div>
             </div>
           </div>
@@ -107,16 +97,6 @@ const RecentProjects = () => {
               >
                 <FaGithub />
                 GitHub
-              </a>
-              <a
-                href={openProject.demoVideo && openProject.demoVideo !== "#" ? openProject.demoVideo : undefined}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 px-6 py-2 rounded-lg bg-blue-700 text-white hover:bg-blue-800 transition"
-                onClick={e => e.stopPropagation()}
-              >
-                <FaPlay />
-                Demo Video
               </a>
             </div>
             <button
