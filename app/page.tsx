@@ -19,7 +19,6 @@ const RecentProjects = dynamic(() => import("@/components/RecentProjects"), { ss
 const ProfileSection = dynamic(() => import("@/components/ProfileSection"), { ssr: false });
 const PositionOfResponsibilities = dynamic(() => import("@/components/PositionOfResponsibilities"), { ssr: false });
 const LiveStatusBox = dynamic(() => import("@/components/LiveStatusBox"), { ssr: false });
-const Approach = dynamic(() => import("@/components/Approach"), { ssr: false });
 const Footer = dynamic(() => import("@/components/Footer"), { ssr: false });
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -45,7 +44,6 @@ const Home = () => {
         <ProfileSection />
         <PositionOfResponsibilities />
         <LiveStatusBox />
-        <Approach />
         <Footer onContactClick={() => setContactOpen(true)} />
       </div>
       <AnimatePresence>
